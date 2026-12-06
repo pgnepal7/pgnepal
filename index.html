@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deep Nepal Education | 3D Digital Curriculum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <!-- 3D Space & Cyber Network Background -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="cyber-grid-overlay"></div>
+
+  <!-- Sci-Fi Holographic Boot Screen -->
+  <div id="boot-screen">
+    <div class="hologram-ring">
+      <div class="ring-inner"></div>
+      <span class="boot-code">DNE // 2026</span>
+    </div>
+    <h1 class="boot-title">DEEP NEPAL EDUCATION</h1>
+    <p class="boot-sub">LOADING CDC, NEB, TU & LOKSEWA NEURAL CURRICULUM...</p>
+    <div class="progress-track"><div class="progress-fill" id="boot-bar"></div></div>
+  </div>
+
+  <!-- Top Navigation HUD -->
+  <header class="hud-header">
+    <div class="brand" onclick="goHome()">
+      <div class="brand-core"></div>
+      <div>
+        <span class="brand-name">DEEP NEPAL</span>
+        <span class="brand-tag">EDUCATION MATRIX</span>
+      </div>
+    </div>
+
+    <div class="hud-controls">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button id="btn-ne" class="lang-btn" onclick="setLang('ne')">नेपाली</button>
+      </div>
+      <button class="hud-btn" onclick="goHome()" id="nav-home">DASHBOARD</button>
+    </div>
+  </header>
+
+  <!-- Breadcrumb Navigation -->
+  <nav class="breadcrumb-bar" id="breadcrumb"></nav>
+
+  <!-- Main Dynamic Viewport -->
+  <main id="app-viewport" class="viewport"></main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>                                          
